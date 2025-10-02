@@ -1,3 +1,4 @@
+// Nested structure in C
 #include<stdio.h>
 
 struct demo
@@ -10,7 +11,7 @@ struct hello
 {
   int no;
   float marks;
-  struct demo dobj; // Nested
+  struct demo dobj; // Nested Structure
 };
 
 int main()
